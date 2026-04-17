@@ -16,7 +16,7 @@ Este projeto foi desenvolvido como uma Single Page Application (SPA) para atuar 
 * **Core:** React 18 + Vite
 * **Estilização e Arquitetura CSS:** `styled-components` (CSS-in-JS)
 * **Renderização de IA:** `react-markdown` & `react-syntax-highlighter`
-* **Inteligência Artificial:** Google Gemini 1.5 Flash API
+* **Inteligência Artificial:** Google Gemini 2.5 Flash API
 
 ## 🚀 Como Executar Localmente
 
